@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Delicious restaurant website with modern UI and food menu."
+    />
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1 class="header-title">Resta<span>urant</span></h1>
+      <ul class="header-menus">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menus">Menus</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="header-cart">
+        <i class="bx bxs-cart"></i>
+        <span class="cart-count">0</span>
+      </div>
+      <div class="header_menu-toggle">
+        <i class="bx bx-menu"></i>
+        <i class="bx bx-x"></i>
+      </div>
+    </header>
+
+    <!-- CART -->
+<div class="cart">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <span class="cart-close">
+            <i class='bx bx-x'></i>
+        </span>
+    </div>
+
+    <div class="cart-items"></div>
+
+    <div class="cart-footer">
+        <h3>Total: $<span class="cart-total">0</span></h3>
+        <button class="secondary-button checkout-btn">
+            Checkout
+        </button>
+    </div>
+
+</div>
+
+    <!-- SECTION: HOME -->
+    <section id="home" class="section-home section-menu">
+      <div class="section-home-content">
+        <h1 class="section-home-title">
+          Welcome to <span>Restaurant</span>, where Flavor Lives!
+        </h1>
+        <div class="section-home-buttons">
+          <button type="button" class="primary-button">Contact</button>
+          <a href="#menu" class="light-button hover-icon-right">
+            Explore
+            <i class="bx bx-right-arrow-alt"></i>
+          </a>
+        </div>
+      </div>
+      <img class="section-home-img" src="images/pad-thai.png" alt="pad-thai" />
+    </section>
+    <!-- END SECTION: HOME -->
+
+    <!-- SECTION: MENUS -->
+    <section class="section-menus section-menu" id="menus">
+      <h1 class="section-title">Our <span>Menu</span></h1>
+      <p class="section-desc">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores cum et
+        voluptas iste ullam dolores commodi quam harum adipisci at laboriosam
+        labore fuga, sunt earum. Laboriosam nobis veritatis minus id!
+      </p>
+      <div class="section-menus_cards">
+        <!--  CARD 1 -->
+        <div class="section-menus_card"
+            data-name="Roasted Chicken"
+            data-price="3.90"
+            data-image="images/roasted-chicken.png"
+            >
+          <img
+            class="section-menus_card-img"
+            src="images/roasted-chicken.png"
+            alt="roasted-chicken"
+          />
+          <h3 class="section-menus_card-title">Roasted Chicken</h3>
+          <div class="section-menus_card-rating">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <span>4.3</span>
+          </div>
+          <div class="section-menus_card-footer">
+            <h2 class="section-menus_card-price">$3.90</h2>
+            <button
+              type="button"
+              class="section-menus_card-button--buy primary-button"
+            >
+              <i class="bx bxs-cart"></i>
+            </button>
+          </div>
+        </div>
+
+        <!--  CARD 2 -->
+        <div class="section-menus_card"
+            data-name="SeaFood Noodles"
+            data-price="4.90"
+            data-image="images/seafood-noodles.png"
+            >
+          <img
+            class="section-menus_card-img"
+            src="images/seafood-noodles.png"
+            alt="SeaFood Noodles"
+          />
+          <h3 class="section-menus_card-title">SeaFood Noodles</h3>
+          <div class="section-menus_card-rating">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <span>5.0</span>
+          </div>
+          <div class="section-menus_card-footer">
+            <h2 class="section-menus_card-price">$4.90</h2>
+            <button
+              type="button"
+              class="section-menus_card-button--buy primary-button"
+            >
+              <i class="bx bxs-cart"></i>
+            </button>
+          </div>
+        </div>
+
+        <!--  CARD 3 -->
+        <div class="section-menus_card"  
+            data-name="Grilled Shrimp"
+            data-price="7.49"
+            data-image="images/grilled-shrimp.png"
+           >
+          <img
+            class="section-menus_card-img"
+            src="images/grilled-shrimp.png"
+            alt="grilled shrimp"
+          />
+          <h3 class="section-menus_card-title">Grilled Shrimp</h3>
+          <div class="section-menus_card-rating">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <span>3.9</span>
+          </div>
+          <div class="section-menus_card-footer">
+            <h2 class="section-menus_card-price">$7.49</h2>
+            <button
+              type="button"
+              class="section-menus_card-button--buy primary-button"
+            >
+              <i class="bx bxs-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END SECTION: MENUS -->
+
+    <!-- SECTION: ABOUT -->
+    <section id="about" class="section-about section-menu">
+      <img
+        loading="lazy"
+        class="section-about_img"
+        src="images/pasta.png"
+        alt="pasta"
+      />
+      <div class="section-about_content">
+        <h1 class="section-title">About <span>Us</span></h1>
+        <p class="section-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti
+          exercitationem quam assumenda commodi nostrum consectetur facere hic,
+          laborum repudiandae autem qui, consequuntur debitis saepe, excepturi
+          sed. Eligendi accusantium molestiae natus.
+        </p>
+        <div class="section-about_stats">
+          <div class="section-about_stat">
+            <h1 class="section-about_stat-number">3+</h1>
+            <div class="section-about_stat-text">
+              <span class="sectiion-about_stat-desc">Years of</span>
+              <h3 class="section-about_stat-title">EXPERIENCE</h3>
+            </div>
+          </div>
+          <div class="section-about_stat">
+            <h1 class="section-about_stat-number">15</h1>
+            <div class="section-about_stat-text">
+              <span class="sectiion-about_stat-desc">Best</span>
+              <h3 class="section-about_stat-title">FOODS</h3>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="primary-button hover-icon-right">
+          Learn More
+          <i class="bx bx-right-arrow-alt"></i>
+        </button>
+      </div>
+      <img
+        class="section-about_image-background-1"
+        src="images/seafood-noodles.png"
+        alt="SeaFood Noodles"
+      />
+      <img
+        class="section-about_image-background-2"
+        src="images/roasted-chicken.png"
+        alt="Roasted Chicken"
+      />
+    </section>
+    <!-- END SECTION: ABOUT -->
+
+    <!-- SECTION: SERVICES -->
+    <section class="section-services section-menu" id="services">
+      <h1 class="section-title">Our <span>Services</span></h1>
+      <p class="section-desc">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Accusantium
+        magnam minus, molestiae eos explicabo ea molestias expedita obcaecati
+        nesciunt unde quis nemo atque cumque inventore quos laborum? Blanditiis,
+        quo maxime.
+      </p>
+      <div class="section-services_cards">
+        <div class="section-services_card">
+          <div class="section-services_card-icon">
+            <i class="bx bx-bowl-hot"></i>
+          </div>
+          <h1 class="section-services_card-title">Dine-In Services</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae
+            autem
+          </p>
+        </div>
+        <div class="section-services_card">
+          <div class="section-services_card-icon">
+            <i class="bx bx-package"></i>
+          </div>
+          <h1 class="section-services_card-title">Takeaway & Delivery</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae
+            autem
+          </p>
+        </div>
+        <div class="section-services_card">
+          <div class="section-services_card-icon">
+            <i class="bx bx-calendar-event"></i>
+          </div>
+          <h1 class="section-services_card-title">Event & Catering</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae
+            autem
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION: END SERVICES -->
+
+    <!-- SECTION: CONTACT -->
+    <section class="section-contact section-menu" id="contact">
+      <div class="section-contact_info">
+        <h1 class="section-title">Contact <span>Us</span></h1>
+        <p class="section-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet
+          doloremque odit veniam nesciunt quisquam repellat expedita
+        </p>
+        <div class="section-contact_info-items">
+          <div class="section-contact_info-item">
+            <div class="section-contact_info-item-icon">
+              <i class="bx bxs-location-plus"></i>
+            </div>
+            <a class="section-contact_info-item-link" href="#">
+              Restaurant Main Road , Lahore Pakistan
+            </a>
+          </div>
+          <div class="section-contact_info-item">
+            <div class="section-contact_info-item-icon">
+              <i class="bx bxl-instagram"></i>
+            </div>
+            <a class="section-contact_info-item-link" href="#">
+              @restaurant_username
+            </a>
+          </div>
+          <div class="section-contact_info-item">
+            <div class="section-contact_info-item-icon">
+              <i class="bx bxl-facebook"></i>
+            </div>
+            <a class="section-contact_info-item-link" href="#">
+              Restaurant Name
+            </a>
+          </div>
+        </div>
+      </div>
+      <form class="section-contact_form" action="#">
+        <input type="text" class="text-field" placeholder="Your name" />
+        <input type="email" class="text-field" placeholder="Email" />
+        <input type="tel" class="text-field" placeholder="Phone number" />
+        <textarea
+          class="text-field text-field--textarea"
+          placeholder="Message"
+          rows="5"
+        ></textarea>
+        <button
+          type="button"
+          class="section-contact_form-button secondary-button"
+        >
+          Send Message
+        </button>
+      </form>
+    </section>
+    <!-- SECTION: END CONTACT -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <h1 class="footer-title">Resta <span>urant</span></h1>
+      <ul class="footer-menus">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menus">Menus</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-divider">
+        <p class="footer-copyright">
+          &copy; 2026 Restaurant. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- END FOOTER -->
+
+    <!-- CHECKOUT MODAL -->
+
+<div class="checkout-modal">
+
+    <div class="checkout-content">
+
+        <div class="checkout-header">
+            <h2>Order Summary</h2>
+
+            <span class="checkout-close">
+                <i class='bx bx-x'></i>
+            </span>
+        </div>
+
+        <div class="checkout-items"></div>
+
+        <div class="checkout-footer">
+            <h3>
+                Total:
+                $<span class="checkout-total">0</span>
+            </h3>
+
+            <button class="primary-button place-order-btn">
+                Place Order
+            </button>
+        </div>
+
+    </div>
+
+</div>
+  </body>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script>
+    ScrollReveal({
+      reset: false,
+      delay: 300,
+      distance: "60px",
+      duration: 1500,
+    });
+
+    // COMPONENTS
+    ScrollReveal().reveal(".section-title");
+    ScrollReveal().reveal(".section-desc", {
+      delay: 600,
+      duration: 2500,
+    });
+
+    // SECTION HOME
+    ScrollReveal().reveal(".section-home-title");
+    ScrollReveal().reveal(".section-home-img", {
+      origin: "right",
+    });
+    ScrollReveal().reveal(".section-home-buttons", {
+      delay: 600,
+    });
+
+    // SECTION MENUS
+    ScrollReveal().reveal(".section-menus_card", {
+      interval: 300,
+    });
+
+    // SECTION ABOUT
+    ScrollReveal().reveal(".section-about_img", {
+      delay: 900,
+      origin: "left",
+    });
+    ScrollReveal().reveal(".section-about_stat", {
+      delay: 1200,
+      interval: 300,
+    });
+    ScrollReveal().reveal(".section-about .primary-button", {
+      duration: 3000,
+      delay: 1200,
+    });
+
+    // SECTION SERVICES
+    ScrollReveal().reveal(".section-services_card", {
+      delay: 1200,
+      interval: 300,
+    });
+
+    // SECTION CONTACT
+    ScrollReveal().reveal(".section-contact_info-item", {
+      delay: 1200,
+      interval: 300,
+    });
+
+    ScrollReveal().reveal(".section-contact_form", {
+      delay: 1800,
+      duration: 3000,
+    });
+  </script>
+
+  <script src="script.js"></script>
+</html>
